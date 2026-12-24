@@ -1,5 +1,9 @@
 # YATF 设计草案
 
+[English](en.md) · **简体中文**
+
+本文为[英文主版本](en.md)的简体中文译本。如有差异，以英文版为准。
+
 Yet Another Tabular Format · 基于 YAML 的数据描述语言
 
 2026 年 12 月 24 日　·　供讨论与原型验证
